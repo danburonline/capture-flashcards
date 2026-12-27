@@ -1,0 +1,52 @@
+{
+  "fundamental/logic/logical-fallacies": {
+    "path": [
+      "Fundamental",
+      "Logic",
+      "Logical Fallacies"
+    ],
+    "mode": "case",
+    "summary": "Spot the flaw in an argument, then try the diagnostic question or counterexample."
+  },
+  "lead/computational-philosophy/consciousness-theories": {
+    "path": [
+      "Lead",
+      "Computational Philosophy",
+      "Consciousness · Theories and Authors"
+    ],
+    "mode": "theory",
+    "summary": "Start with a theory. Recall its proponents, central claim, an example and a serious objection.",
+    "sections": {
+      "1": "Cognitive and neural theories",
+      "22": "Life, perception and selfhood",
+      "37": "Functionalism and computation",
+      "60": "Materialism and physicalism",
+      "78": "Dualism and the mind–body relation",
+      "90": "Idealism and related traditions",
+      "112": "Neutral monism and panpsychism",
+      "125": "Experience and representation",
+      "138": "Quantum and field proposals",
+      "154": "David Pearce on sentience",
+      "159": "Smoothbrains and related proposals"
+    }
+  },
+  "lead/computational-philosophy/consciousness-cases": {
+    "path": [
+      "Lead",
+      "Computational Philosophy",
+      "Consciousness · Cases and Arguments"
+    ],
+    "mode": "case",
+    "summary": "Start with an observation or thought experiment. Identify the idea and explain what the case can establish.",
+    "sections": {
+      "1": "Experience and evidence",
+      "10": "Functionalism and its varieties",
+      "33": "Mind and matter",
+      "53": "Arguments about experience",
+      "61": "Scientific theories",
+      "82": "Testing rival predictions",
+      "86": "Computation and biology",
+      "94": "Continuity and personal identity"
+    }
+  }
+}

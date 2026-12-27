@@ -1,0 +1,206 @@
+# Consciousness · Theories and Authors
+
+[Flashcards](../../../../README.md)  /  Lead  /  Computational Philosophy
+
+Start with a theory. Recall its proponents, central claim, an example and a serious objection.
+
+166 cards. Open a prompt and choose **Reveal the answer**.
+
+## Cognitive and neural theories
+
+- 001 · [Global workspace theory (GWT)](001-global-workspace-theory-gwt.md)
+- 002 · [Global neuronal workspace theory (GNWT)](002-global-neuronal-workspace-theory-gnwt.md)
+- 003 · [Integrated information theory (IIT)](003-integrated-information-theory-iit.md)
+- 004 · [Recurrent processing theory (RPT)](004-recurrent-processing-theory-rpt.md)
+- 005 · [Actualist higher-order thought theory (HOT)](005-actualist-higher-order-thought-theory-hot.md)
+- 006 · [Dispositional higher-order thought theory (HOT)](006-dispositional-higher-order-thought-theory-hot.md)
+- 007 · [Higher-order perception theory (HOP) or inner sense](007-higher-order-perception-theory-hop-or-inner-sense.md)
+- 008 · [Higher-order state space model (HOSS)](008-higher-order-state-space-model-hoss.md)
+- 009 · [Predictive processing (PP)](009-predictive-processing-pp.md)
+- 010 · [Predictive global neuronal workspace (PGNW)](010-predictive-global-neuronal-workspace-pgnw.md)
+- 011 · [Interoceptive predictive coding of conscious presence](011-interoceptive-predictive-coding-of-conscious-presence.md)
+- 012 · [Attention schema theory (AST)](012-attention-schema-theory-ast.md)
+- 013 · [Consciousness as a memory system](013-consciousness-as-a-memory-system.md)
+- 014 · [Dynamic core hypothesis](014-dynamic-core-hypothesis.md)
+- 015 · [Radical plasticity thesis](015-radical-plasticity-thesis.md)
+- 016 · [Adaptive resonance theory (ART)](016-adaptive-resonance-theory-art.md)
+- 017 · [Higher-order representation of a representation theory (HOROR)](017-higher-order-representation-of-a-representation-theory-horor.md)
+- 018 · [Higher-order syntactic thought theory (HOST)](018-higher-order-syntactic-thought-theory-host.md)
+- 019 · [Attended intermediate-level representations theory (AIR)](019-attended-intermediate-level-representations-theory-air.md)
+- 020 · [Temporo-spatial theory of consciousness (TTC)](020-temporo-spatial-theory-of-consciousness-ttc.md)
+- 021 · [Passive frame theory (PFT)](021-passive-frame-theory-pft.md)
+
+## Life, perception and selfhood
+
+- 022 · [Biological naturalism](022-biological-naturalism.md)
+- 023 · [Life-based biological naturalism](023-life-based-biological-naturalism.md)
+- 024 · [Biological computationalism](024-biological-computationalism.md)
+- 025 · [Core and extended consciousness](025-core-and-extended-consciousness.md)
+- 026 · [Homeostatic feelings and subjectivity](026-homeostatic-feelings-and-subjectivity.md)
+- 027 · [The affective core of consciousness](027-the-affective-core-of-consciousness.md)
+- 028 · [A subcortical account of basic consciousness](028-a-subcortical-account-of-basic-consciousness.md)
+- 029 · [Micro-consciousnesses and perceptual disunity](029-micro-consciousnesses-and-perceptual-disunity.md)
+- 030 · [Sensorimotor theory of visual consciousness](030-sensorimotor-theory-of-visual-consciousness.md)
+- 031 · [Self-model theory of subjectivity](031-self-model-theory-of-subjectivity.md)
+- 032 · [Integrated world modelling theory (IWMT)](032-integrated-world-modelling-theory-iwmt.md)
+- 033 · [Gestalt isomorphism in spatial perception](033-gestalt-isomorphism-in-spatial-perception.md)
+- 034 · [Reflexive monism](034-reflexive-monism.md)
+- 035 · [Neurophenomenal structuralism](035-neurophenomenal-structuralism.md)
+- 036 · [Neurophenomenology](036-neurophenomenology.md)
+
+## Functionalism and computation
+
+- 037 · [Functionalism about mental states](037-functionalism-about-mental-states.md)
+- 038 · [Machine-state functionalism](038-machine-state-functionalism.md)
+- 039 · [Analytic functionalism](039-analytic-functionalism.md)
+- 040 · [Psychofunctionalism](040-psychofunctionalism.md)
+- 041 · [The Ramsey–Lewis account of mental terms](041-the-ramseylewis-account-of-mental-terms.md)
+- 042 · [Role functionalism](042-role-functionalism.md)
+- 043 · [Realiser functionalism](043-realiser-functionalism.md)
+- 044 · [Lewis’s population-relative account of pain](044-lewiss-population-relative-account-of-pain.md)
+- 045 · [Anchored functionalism](045-anchored-functionalism.md)
+- 046 · [Teleofunctionalism](046-teleofunctionalism.md)
+- 047 · [Homuncular functionalism](047-homuncular-functionalism.md)
+- 048 · [Long-arm and short-arm functionalism](048-long-arm-and-short-arm-functionalism.md)
+- 049 · [The extended mind and functional parity](049-the-extended-mind-and-functional-parity.md)
+- 050 · [Functional accounts of sensory quality spaces](050-functional-accounts-of-sensory-quality-spaces.md)
+- 051 · [A functional account of introspection](051-a-functional-account-of-introspection.md)
+- 052 · [Classical computational theory of mind](052-classical-computational-theory-of-mind.md)
+- 053 · [The language of thought hypothesis](053-the-language-of-thought-hypothesis.md)
+- 054 · [Connectionism](054-connectionism.md)
+- 055 · [The mechanistic account of computation](055-the-mechanistic-account-of-computation.md)
+- 056 · [Computational functionalism about consciousness](056-computational-functionalism-about-consciousness.md)
+- 057 · [Non-reductive functionalism and organisational invariance](057-non-reductive-functionalism-and-organisational-invariance.md)
+- 058 · [Canonical functionalism](058-canonical-functionalism.md)
+- 059 · [Intrinsic computational functionalism](059-intrinsic-computational-functionalism.md)
+
+## Materialism and physicalism
+
+- 060 · [Materialism and physicalism](060-materialism-and-physicalism.md)
+- 061 · [Epicurean atomism about the soul](061-epicurean-atomism-about-the-soul.md)
+- 062 · [Mechanical materialism](062-mechanical-materialism.md)
+- 063 · [Linguistic physicalism](063-linguistic-physicalism.md)
+- 064 · [Contemporary physicalism and Hempel’s dilemma](064-contemporary-physicalism-and-hempels-dilemma.md)
+- 065 · [Type identity theory](065-type-identity-theory.md)
+- 066 · [Token identity theory](066-token-identity-theory.md)
+- 067 · [Anomalous monism](067-anomalous-monism.md)
+- 068 · [Reductive physicalism](068-reductive-physicalism.md)
+- 069 · [Non-reductive physicalism](069-non-reductive-physicalism.md)
+- 070 · [Supervenience physicalism](070-supervenience-physicalism.md)
+- 071 · [Subset physicalism](071-subset-physicalism.md)
+- 072 · [Grounding physicalism](072-grounding-physicalism.md)
+- 073 · [Fundamentality physicalism](073-fundamentality-physicalism.md)
+- 074 · [Eliminative materialism](074-eliminative-materialism.md)
+- 075 · [Type A materialism](075-type-a-materialism.md)
+- 076 · [Type B materialism](076-type-b-materialism.md)
+- 077 · [Type C materialism](077-type-c-materialism.md)
+
+## Dualism and the mind–body relation
+
+- 078 · [Cartesian substance dualism](078-cartesian-substance-dualism.md)
+- 079 · [Property dualism](079-property-dualism.md)
+- 080 · [Predicate dualism](080-predicate-dualism.md)
+- 081 · [Interactionist dualism](081-interactionist-dualism.md)
+- 082 · [Epiphenomenalism](082-epiphenomenalism.md)
+- 083 · [Occasionalism](083-occasionalism.md)
+- 084 · [Psychophysical parallelism](084-psychophysical-parallelism.md)
+- 085 · [Naturalistic dualism](085-naturalistic-dualism.md)
+- 086 · [Broad’s emergentism about consciousness](086-broads-emergentism-about-consciousness.md)
+- 087 · [Emergent substance dualism](087-emergent-substance-dualism.md)
+- 088 · [Aristotelian hylomorphism](088-aristotelian-hylomorphism.md)
+- 089 · [Spinoza’s double-aspect account](089-spinozas-double-aspect-account.md)
+
+## Idealism and related traditions
+
+- 090 · [Metaphysical idealism](090-metaphysical-idealism.md)
+- 091 · [Berkeley’s immaterialism](091-berkeleys-immaterialism.md)
+- 092 · [Monadology on an idealist reading](092-monadology-on-an-idealist-reading.md)
+- 093 · [Transcendental idealism](093-transcendental-idealism.md)
+- 094 · [Fichte’s idealism of the self-positing ‘I’](094-fichtes-idealism-of-the-self-positing-i.md)
+- 095 · [Schelling’s philosophy of identity](095-schellings-philosophy-of-identity.md)
+- 096 · [Hegel’s absolute idealism](096-hegels-absolute-idealism.md)
+- 097 · [The world as will and representation](097-the-world-as-will-and-representation.md)
+- 098 · [Green’s idealism of an eternal consciousness](098-greens-idealism-of-an-eternal-consciousness.md)
+- 099 · [Bradley’s experiential absolute idealism](099-bradleys-experiential-absolute-idealism.md)
+- 100 · [McTaggart’s pluralistic idealism](100-mctaggarts-pluralistic-idealism.md)
+- 101 · [Ward’s idealism of interacting monads](101-wards-idealism-of-interacting-monads.md)
+- 102 · [Theistic personal idealism](102-theistic-personal-idealism.md)
+- 103 · [Howison’s ethical personal idealism](103-howisons-ethical-personal-idealism.md)
+- 104 · [Royce’s idealism of the Absolute Knower](104-royces-idealism-of-the-absolute-knower.md)
+- 105 · [Peirce’s objective idealism](105-peirces-objective-idealism.md)
+- 106 · [Advaita Vedānta and nondual consciousness](106-advaita-vedanta-and-nondual-consciousness.md)
+- 107 · [Recognition theory in Kashmiri Śaivism (Pratyabhijñā)](107-recognition-theory-in-kashmiri-saivism-pratyabhijna.md)
+- 108 · [Yogācāra and the mind-only thesis](108-yogacara-and-the-mind-only-thesis.md)
+- 109 · [Analytic idealism](109-analytic-idealism.md)
+- 110 · [Perennial idealism](110-perennial-idealism.md)
+- 111 · [Conscious realism](111-conscious-realism.md)
+
+## Neutral monism and panpsychism
+
+- 112 · [Neutral monism](112-neutral-monism.md)
+- 113 · [The theory of elements](113-the-theory-of-elements.md)
+- 114 · [Radical empiricism and pure experience](114-radical-empiricism-and-pure-experience.md)
+- 115 · [Event-based neutral monism](115-event-based-neutral-monism.md)
+- 116 · [Russellian monism](116-russellian-monism.md)
+- 117 · [Panpsychism and panexperientialism](117-panpsychism-and-panexperientialism.md)
+- 118 · [Realistic monism](118-realistic-monism.md)
+- 119 · [Constitutive micropsychism](119-constitutive-micropsychism.md)
+- 120 · [Layered emergentist panpsychism](120-layered-emergentist-panpsychism.md)
+- 121 · [Fusionist panpsychism](121-fusionist-panpsychism.md)
+- 122 · [Panprotopsychism](122-panprotopsychism.md)
+- 123 · [Panqualityism](123-panqualityism.md)
+- 124 · [Constitutive cosmopsychism](124-constitutive-cosmopsychism.md)
+
+## Experience and representation
+
+- 125 · [Philosophical behaviourism](125-philosophical-behaviourism.md)
+- 126 · [Multiple drafts model](126-multiple-drafts-model.md)
+- 127 · [Illusionism about phenomenal consciousness](127-illusionism-about-phenomenal-consciousness.md)
+- 128 · [First-order representationalism](128-first-order-representationalism.md)
+- 129 · [The PANIC theory of consciousness](129-the-panic-theory-of-consciousness.md)
+- 130 · [Phenomenal intentionality theory](130-phenomenal-intentionality-theory.md)
+- 131 · [Naïve realism about perception](131-naive-realism-about-perception.md)
+- 132 · [Metaphysical disjunctivism about perception](132-metaphysical-disjunctivism-about-perception.md)
+- 133 · [Adverbialism about perception](133-adverbialism-about-perception.md)
+- 134 · [Self-representationalism](134-self-representationalism.md)
+- 135 · [Pre-reflective self-awareness](135-pre-reflective-self-awareness.md)
+- 136 · [Phenomenal overflow](136-phenomenal-overflow.md)
+- 137 · [Cognitive closure about consciousness](137-cognitive-closure-about-consciousness.md)
+
+## Quantum and field proposals
+
+- 138 · [Orchestrated objective reduction (Orch OR)](138-orchestrated-objective-reduction-orch-or.md)
+- 139 · [Consciousness-induced collapse](139-consciousness-induced-collapse.md)
+- 140 · [Super-resistance models of quantum collapse](140-super-resistance-models-of-quantum-collapse.md)
+- 141 · [Quantum Zeno account of attention](141-quantum-zeno-account-of-attention.md)
+- 142 · [Quantum tunnelling account of voluntary action](142-quantum-tunnelling-account-of-voluntary-action.md)
+- 143 · [Nuclear spin hypothesis of quantum cognition](143-nuclear-spin-hypothesis-of-quantum-cognition.md)
+- 144 · [Dissipative quantum brain model](144-dissipative-quantum-brain-model.md)
+- 145 · [Quantum probability models of cognition](145-quantum-probability-models-of-cognition.md)
+- 146 · [Active information in mind and matter](146-active-information-in-mind-and-matter.md)
+- 147 · [The Pauli–Jung conjecture](147-the-paulijung-conjecture.md)
+- 148 · [Holonomic brain theory](148-holonomic-brain-theory.md)
+- 149 · [Zero-point field resonance hypothesis](149-zero-point-field-resonance-hypothesis.md)
+- 150 · [Conscious electromagnetic information field theory (CEMI)](150-conscious-electromagnetic-information-field-theory-cemi.md)
+- 151 · [Electromagnetic field pattern identity theory](151-electromagnetic-field-pattern-identity-theory.md)
+- 152 · [Thalamic electromagnetic field hypothesis](152-thalamic-electromagnetic-field-hypothesis.md)
+- 153 · [Inward electromagnetic field hypothesis](153-inward-electromagnetic-field-hypothesis.md)
+
+## David Pearce on sentience
+
+- 154 · [Non-materialist physicalism (physicalistic idealism)](154-non-materialist-physicalism-physicalistic-idealism.md)
+- 155 · [Schrödinger’s neurons and phenomenal binding](155-schrodingers-neurons-and-phenomenal-binding.md)
+- 156 · [The binding objection to classical digital minds](156-the-binding-objection-to-classical-digital-minds.md)
+- 157 · [Full-spectrum superintelligence](157-full-spectrum-superintelligence.md)
+- 158 · [Gradients of well-being and the abolitionist project](158-gradients-of-well-being-and-the-abolitionist-project.md)
+
+## Smoothbrains and related proposals
+
+- 159 · [Digital consciousness at the hardware level](159-digital-consciousness-at-the-hardware-level.md)
+- 160 · [Functional and phenomenal introspection in machines](160-functional-and-phenomenal-introspection-in-machines.md)
+- 161 · [Two-stroke model of attention and awareness](161-two-stroke-model-of-attention-and-awareness.md)
+- 162 · [Fractional Fourier hypothesis of perception](162-fractional-fourier-hypothesis-of-perception.md)
+- 163 · [Path integrals and the geometry of experience](163-path-integrals-and-the-geometry-of-experience.md)
+- 164 · [Orbifolds and symmetry in experience](164-orbifolds-and-symmetry-in-experience.md)
+- 165 · [Topological pockets and the boundary of a subject](165-topological-pockets-and-the-boundary-of-a-subject.md)
+- 166 · [Symmetry Theory of Valence (STV)](166-symmetry-theory-of-valence-stv.md)
