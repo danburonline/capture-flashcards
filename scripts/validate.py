@@ -1,4 +1,4 @@
-"""Validate the public Markdown collection and build the deck indexes."""
+"""Validate the public Markdown collection and build its overview and deck indexes."""
 import argparse
 import html
 import json
@@ -86,6 +86,8 @@ def check_collection(cards):
                 number = NUMBERED.fullmatch(filename)
                 require(number and int(number[1]) > 0, "Use a numbered Markdown filename.")
                 n = int(number[1])
+                if spec["mode"] == "case":
+                    require(filename == f"{n:03}-case.md", f"Keep the answer hidden. Use {n:03}-case.md.")
                 require(n not in seen, "Duplicate card number.")
                 seen.add(n)
                 total_links += check_card(content, spec["mode"])
@@ -117,7 +119,40 @@ def read_collection():
     return cards
 
 
+def read_overview():
+    """Keep the hand-written text on either side of the generated deck table."""
+    path = ROOT / "README.md"
+    require(not path.is_symlink(), "Refusing to follow a symlink.")
+    text = path.read_text(encoding="utf-8")
+    start, end = "<!-- decks:start -->", "<!-- decks:end -->"
+    require(text.count(start) == text.count(end) == 1 and text.index(start) < text.index(end),
+            "Expected one ordered pair of deck markers in README.md.")
+    return text[:text.index(start) + len(start)], text[text.index(end):]
+
+
+def overview(cards):
+    before, after = read_overview()
+    total = sum(len(cards[deck]) for deck in DECKS)
+    lines = [f"**{total} {'card' if total == 1 else 'cards'}** across "
+             f"{len(DECKS)} {'deck' if len(DECKS) == 1 else 'decks'}.", "",
+             "| Deck | Cards | What to practise |", "| --- | ---: | --- |"]
+    for deck, spec in DECKS.items():
+        name = spec["path"][-1].replace("|", r"\|")
+        summary = spec["summary"].replace("|", r"\|")
+        lines.append(f"| [{name}](decks/{deck}/) | {len(cards[deck])} | {summary} |")
+    return "\n".join([before, "", *lines, "", after])
+
+
+def update_index(path, expected, write):
+    require(not path.is_symlink(), "Refusing to follow a symlink.")
+    if path.exists() and path.read_text(encoding="utf-8") == expected:
+        return
+    require(write, f"Refresh {path.relative_to(ROOT)} with python3 scripts/validate.py --index")
+    path.write_text(expected, encoding="utf-8")
+
+
 def indexes(cards, write=False):
+    update_index(ROOT / "README.md", overview(cards), write)
     for deck, spec in DECKS.items():
         section = spec.get("sections", {})
         heading = spec["path"][-1]
@@ -140,18 +175,12 @@ def indexes(cards, write=False):
             question = html.escape(question.replace("*", "").replace("\n", " "), quote=False)
             lines.append(f"- {num:03} · [{question}]({name})")
         expected = "\n".join(lines).rstrip() + "\n"
-        index = deck_path(deck) / "README.md"
-        require(not index.is_symlink(), "Refusing to follow a symlink.")
-        if write:
-            index.write_text(expected, encoding="utf-8")
-        else:
-            require(index.exists() and index.read_text(encoding="utf-8") == expected,
-                    f"Refresh {deck} with python3 scripts/validate.py --index")
+        update_index(deck_path(deck) / "README.md", expected, write)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--index", action="store_true", help="refresh the Markdown deck indexes")
+    parser.add_argument("--index", action="store_true", help="refresh the overview and deck indexes")
     try:
         data = read_collection()
         indexes(data, parser.parse_args().index)

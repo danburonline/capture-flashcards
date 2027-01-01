@@ -21,6 +21,8 @@ For a new deck, create the matching path in Mochi, add its entry in `decks.json`
 
 Sync is manual. Run `status` before and after each change. Make a backup before large edits. A snapshot covers the registered card records. For a full account backup, use Mochi’s own export as well.
 
+Before sending any cards, `push` checks every deck that would receive new or edited cards. It stops the whole batch if any destination is published, public, archived, trashed or uses a template. An unchanged published deck can stay linked.
+
 ## Resolving differences
 
 The private map ties stable filenames to Mochi IDs and the previous text. Keep the filenames when you revise a title. If the same card changes differently on both sides, sync stops. Compare the two versions and put the agreed wording on both sides, then run `pull` to record the agreement. If a file or card disappears, restore it or investigate the mapping. The scripts never propagate deletions.

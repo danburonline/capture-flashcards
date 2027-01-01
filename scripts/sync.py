@@ -10,7 +10,8 @@ import sys
 from tempfile import NamedTemporaryFile
 
 from mochi import connect
-from validate import ROOT, DECKS, check_collection, indexes, read_collection, require, slug, title, to_markdown
+from validate import (ROOT, DECKS, check_collection, indexes, read_collection, read_overview,
+                      require, slug, title, to_markdown)
 
 PRIVATE = ROOT / ".mochi"
 STATE = PRIVATE / "state.json"
@@ -94,6 +95,15 @@ def plan(local, remote, ids, state):
     return steps
 
 
+def check_destinations(client, ids, steps):
+    """Check every destination before the first remote write."""
+    destinations = {deck for what, deck, _, _ in steps if what in {"push", "create"}}
+    for deck in sorted(destinations):
+        info = client.call("get_deck", {"deck-id": ids[deck]})
+        require(not any(info.get(x) for x in ("published?", "public?", "trashed?",
+                "archived?", "template-id", "publish-id")), f"Unexpected Mochi deck settings: {deck}")
+
+
 def run(action, client):
     ids = client.paths()
     records = {key: client.cards(did) for key, did in ids.items()}
@@ -140,11 +150,9 @@ def run(action, client):
         if what in {"pull", "import"}:
             target[deck][name] = remote[deck][cid]
     check_collection(target)
+    read_overview()  # Check the deck markers before writing cards or updating the private map.
     if not pull:
-        for did in ids.values():
-            info = client.call("get_deck", {"deck-id": did})
-            require(not any(info.get(x) for x in ("published?", "public?", "trashed?",
-                    "archived?", "template-id", "publish-id")), "Unexpected Mochi deck settings.")
+        check_destinations(client, ids, steps)
     for what, deck, name, cid in steps:
         file = ROOT / "decks" / deck / name
         if what in {"push", "create"} and pull:

@@ -15,6 +15,6 @@ This is a public collection of sourced Markdown flashcards. The cards in `decks/
 
 1. Read the deck register and a neighbouring card. Copy its Markdown layout, including the blank lines and the answer disclosure. Use one `##` heading per card. Case files use `001-case.md` and theory files use `001-topic-name.md`. Choose the next unused number. Keep existing filenames stable.
 2. Check `python3 scripts/sync.py status` before editing a linked collection. Reconcile any pending edits. See [SYNC.md](SYNC.md) for the manual workflow.
-3. After editing, run `python3 scripts/validate.py --index`, `python3 scripts/validate.py` and `python3 -m unittest discover -s tests`. Update the root overview when counts or decks change. The generated indexes are disposable views of the cards.
+3. After editing, run `python3 scripts/validate.py --index`, `python3 scripts/validate.py` and `python3 -m unittest discover -s tests`. The first command regenerates the deck indexes and the table and counts between the deck markers in the root README. Edit the cards and `decks.json` to change those views.
 4. Use the original sources to resolve factual disputes. Keep private notes, review records, account identifiers, exports and credentials out of public files.
 5. Keep changes scoped to the request. A Mochi sync and a GitHub push are separate operations. Never push to GitHub without explicit approval.
